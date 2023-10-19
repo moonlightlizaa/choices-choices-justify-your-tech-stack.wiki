@@ -67,12 +67,11 @@ _Voor mij is dit handig om te weten, omdat ik nog een paar punten van semester 2
 
 4. **Component-Oriented**: Astro werkt ook met componenten. Dit zorgt ervoor dat je herbruikbare en geïsoleerde componenten kan maken, wat de codeorganisatie en het onderhoud vereenvoudigt.
 
-5. **Simplified Syntax**: Astro uses a simplified syntax for creating components and layouts. It has a concise and intuitive template syntax, which can reduce the cognitive load on developers and make the code more readable.
-
 <img width="1792" alt="Screenshot 2023-10-19 at 10 05 24 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/ee59dda5-0a13-4b7a-8104-83fdd38f0506">
 
 Ik heb uiteindelijk ook nog even de documentatie van Astro bekeken om te kijken of ik het kon begrijpen (ik heb soms dat ik documentatie lees en er helemaal niets van begrijp). De documentatie was voor mij heel duidelijk. Wat mij al helemaal over de grens haalde om voor Astro te kiezen was dat ik niet zelf handmatig routes hoefde te maken (yay!)
 
+_Ook had ik nog van een paar medestudenten vernomen dat Astro een paar overeenkomsten heeft met SvelteKit. _
 
 ***
 
