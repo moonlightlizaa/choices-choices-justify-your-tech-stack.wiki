@@ -44,7 +44,7 @@ Ik heb deze website eerder bezocht toen ik bij de corona informatielijn werkte i
 De website met de documentatie van Astro is ook gemaakt met Astro
 
 ***
-## Pro's van werken met Astro!
+### Pro's van werken met Astro!
 
 1. **Optimized Loading**: Astro optimaliseert het laden van assets zoals JavaScript en CSS om onnodige downloads te verminderen en de prestaties van de site te verbeteren. Dit betekent minder tijd besteed aan het optimaliseren van asset-laden en meer focus op het bouwen van functies. 
 
