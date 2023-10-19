@@ -20,16 +20,11 @@ Vervolgens heb ik onderzoek gedaan naar de pro's en con's van het werken met Ast
 <br>
 **3. Content Management eXperience**
 
-Het is namelijk belangrijk dat ik iets uitkies waarmee niet alleen ik goed mee kan werken, maar ook anderen developers en eventuele opdrachtgevers. Ik heb 
-
-Optimized Loading: 
-
-Astro optimizes the loading of assets like JavaScript and CSS to reduce unnecessary downloads and improve site performance. This means less time spent on optimizing asset loading and more focus on building features.
-
+Het is namelijk belangrijk dat ik iets uitkies waarmee niet alleen ik goed mee kan werken, maar ook anderen developers en eventuele opdrachtgevers. 
 
 ***
 
-Voorbeelden van websites die gemaakt zijn met Astro!
+## Voorbeelden van websites die gemaakt zijn met Astro!
 
 Op de website van Astro kan je ook een showcase vinden met websites die met Astro gemaakt zijn. Ik zag er een paar die ik wel leuk/interessant vond. En ook een paar websites die ik eerder zelf heb bezocht en er nu achterkom dat het met Astro gemaakt is. 
 
@@ -42,3 +37,26 @@ Ik vond de interactieve piano op de homepage heel leuk! 😊
 Ik heb deze website eerder bezocht toen ik bij de corona informatielijn werkte in 2022! Dit is leuk, want het is een Nederlandse website. 
 
 3. [Day of the Dead](https://dayofthedead.holiday/)
+4. [Astro Documentie](https://docs.astro.build/en/getting-started/)
+
+De website met de documentatie van Astro is ook gemaakt met Astro
+
+***
+## Pro's van werken met Astro!
+
+1. **Optimized Loading**: Astro optimaliseert het laden van assets zoals JavaScript en CSS om onnodige downloads te verminderen en de prestaties van de site te verbeteren. Dit betekent minder tijd besteed aan het optimaliseren van asset-laden en meer focus op het bouwen van functies. 
+
+<img width="1792" alt="Screenshot 2023-10-19 at 9 56 34 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/654b902f-ce9b-4fd9-965f-f3c61cfffa9a">
+
+
+Om dit te testen heb ik even een test uitgevoerd op een van de websites op te kijken wat de performance score was.
+
+
+<img width="1790" alt="Screenshot 2023-10-19 at 9 49 38 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/3635cd30-6deb-4757-bbdf-68809173177d">
+
+_Voor mij is dit handig om te weten, omdat ik nog een paar punten van semester 2 moet inhalen over performance, dus dan kan ik daar tegelijkertijd aan denken en werken!_
+
+
+
+***
+
