@@ -71,12 +71,50 @@ _Voor mij is dit handig om te weten, omdat ik nog een paar punten van semester 2
 
 Ik heb uiteindelijk ook nog even de documentatie van Astro bekeken om te kijken of ik het kon begrijpen (ik heb soms dat ik documentatie lees en er helemaal niets van begrijp). De documentatie was voor mij heel duidelijk. Wat mij al helemaal over de grens haalde om voor Astro te kiezen was dat ik niet zelf handmatig routes hoefde te maken (yay!)
 
-_Ook had ik nog van een paar medestudenten vernomen dat Astro een paar overeenkomsten heeft met SvelteKit. _
+_Ook had ik nog van een paar medestudenten vernomen dat Astro een paar overeenkomsten heeft met SvelteKit._
 
 ***
 
 ## Headless CMS: ButterCMS
 
-Bij het uitkiezen voor een Headless CMS om te gebruiken voor Astro heb ik eerlijk gezegd op google opgezocht wat de beste Headless CMS zijn voor Astro. Hier heb ik ButterCMS gevonden. 
+Bij het uitkiezen voor een Headless CMS om te gebruiken voor Astro heb ik eerlijk gezegd op google opgezocht wat de beste Headless CMS zijn voor Astro. Hierdoor heb ik ButterCMS gevonden. 
+
+<img width="1791" alt="Screenshot 2023-10-19 at 10 26 09 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/5fde9148-2130-4853-88f6-b5bfc66f76dd">
+
+### Pros en cons voor ButterCMS
 
 
+## Ervaring
+
+Het is natuurlijk makkelijk om informatie op te zoeken, maar in de praktijk kan het altijd anders gaan. Wat ik heb na al het onderzoek heb gedaan is Astro en ButterCMS uitproberen. Ik heb de repo van de leertaak geforkt en uiteindelijk via ButterCMS een starter gemaakt om te kijken hoe de mappenstructuur in Astro eruit ziet. En ook om te kijken of het wel goed samenwerkt. Ik heb mijn bevindingen hiervoor ook gedocumenteerd. 
+
+### De installatie van Astro + ButterCMS
+
+De installatie van Astro en ButterCMS ging heel makkelijk. Als eerste maak je een account (kan ook met GitHub) aan op ButterCMS en kan je verschillende frameworks kiezen. In dit geval heb ik voor Astro gekozen. ButterCMS geeft gelijk aan hoe je moet beginnen en biedt een starter aan. 
+
+Hieronder leg ik stap voor stap uit hoe ik de starter heb geïnstalleerd.
+
+---
+
+1. Als eerst heb ik de repo voor de opdracht geforkt naar mijn eigen GitHub account
+2. Na het aanmaken van een account op ButterCMS heb ik Astro als framework geselecteerd
+3. Ik heb de repo geopend in VSCode en de volgende stappen in de terminal uitgevoerd: 
+
+```jsx
+git clone https://github.com/ButterCMS/astro-starter-buttercms.git
+cd astro-starter-buttercms
+npm install
+```
+
+1. Om de content van ButterCMS te laten zien op je site moet je de ButterCMS API token ook nog in de terminal zetten. Gelukkig geeft ButterCMS ook makkelijk aan wat je in de terminal moet zetten
+
+```jsx
+echo 'ASTRO_APP_BUTTER_CMS_API_KEY'=b34095ab1db623b37a48aae5c5bff0bdb34483bf' >> .env
+```
+
+1. Om de local versie van de site te bekijken hoef je alleen nog maar **npm run dev** uit te voeren. Je kan het dan bekijken via localhost:3000
+
+<img width="1481" alt="Screenshot 2023-10-18 at 2 09 17 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/58232bb1-146f-4c96-b673-bdb1a7d0a675">
+
+
+Het is makkelijk om eerst met een starter te beginnen, zodat je kan zien hoe alles een beetje in elkaar zit. Mijn volgende stap is om nu een beetje te onderzoeken hoe Astro en ButterCMS werkt. Het process ging heel smooth! Ik heb ook even kunnen kijken naar hoe alles er in Butter CMS uitziet. 
