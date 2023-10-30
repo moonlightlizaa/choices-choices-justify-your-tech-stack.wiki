@@ -84,7 +84,7 @@ Bij het uitkiezen voor een Headless CMS om te gebruiken voor Astro heb ik eerlij
 ### Pros en cons voor ButterCMS
 
 
-## Ervaring
+## Ervaring in de eerste week! (Installatie en oriëntatie)
 
 Het is natuurlijk makkelijk om informatie op te zoeken, maar in de praktijk kan het altijd anders gaan. Wat ik heb na al het onderzoek heb gedaan is Astro en ButterCMS uitproberen. Ik heb de repo van de leertaak geforkt en uiteindelijk via ButterCMS een starter gemaakt om te kijken hoe de mappenstructuur in Astro eruit ziet. En ook om te kijken of het wel goed samenwerkt. Ik heb mijn bevindingen hiervoor ook gedocumenteerd. 
 
