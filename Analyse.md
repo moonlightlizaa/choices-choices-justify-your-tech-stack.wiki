@@ -122,4 +122,8 @@ echo 'ASTRO_APP_BUTTER_CMS_API_KEY'=b34095ab1db623b37a48aae5c5bff0bdb34483bf' >>
 <img width="1481" alt="Screenshot 2023-10-18 at 2 09 17 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/58232bb1-146f-4c96-b673-bdb1a7d0a675">
 
 
-Het is makkelijk om eerst met een starter te beginnen, zodat je kan zien hoe alles een beetje in elkaar zit. Mijn volgende stap is om nu een beetje te onderzoeken hoe Astro en ButterCMS werkt. Het process ging heel smooth! Ik heb ook even kunnen kijken naar hoe alles er in Butter CMS uitziet. 
+Het is makkelijk om eerst met een starter te beginnen, zodat je kan zien hoe alles een beetje in elkaar zit. Mijn volgende stap is om nu een beetje te onderzoeken hoe Astro en ButterCMS werkt. Het process voor de installatie ging heel smooth! 
+
+## Ervaring in week 2 en 3! 
+
+Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt met Astro en ButterCMS
