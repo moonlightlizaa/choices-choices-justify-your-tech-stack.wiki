@@ -126,4 +126,4 @@ Het is makkelijk om eerst met een starter te beginnen, zodat je kan zien hoe all
 
 ## Ervaring in week 2 en 3! 
 
-Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt met Astro en ButterCMS
+Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt met Astro en ButterCMS. 
