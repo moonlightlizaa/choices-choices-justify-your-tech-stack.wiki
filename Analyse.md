@@ -83,6 +83,11 @@ Bij het uitkiezen voor een Headless CMS om te gebruiken voor Astro heb ik eerlij
 
 ### Pros en cons voor ButterCMS
 
+1. Prijzen
+
+ButterCMS is wel heel prijzig! Dit kan voor sommige bedrijven of zelfs zelfstandige heel duur worden om te gebruiken! Ik heb wel contact gezocht met de klantenservice en ik mag ButterCMS voor educatieve doeleinden gratis gebruiken als ik hun logo wel in de footer van de website zet. Dus dat is wel een pluspunt voor mij. Dit is ook mogelijk voor een website met persoonlijke doeleinden. 
+
+<img width="1341" alt="Screenshot 2023-10-30 at 12 33 53 PM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/092386a8-1a5b-49a6-8f8c-a3a3a86f4800">
 
 ## Ervaring in de eerste week! (Installatie en oriëntatie)
 
