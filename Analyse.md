@@ -143,6 +143,7 @@ Ook kon je niet meerdere sites aanmaken, dus je kon ook niet fresh meer beginnen
 
 <img width="1792" alt="Screenshot 2023-11-02 at 6 50 09 AM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/9013386b-067d-4e10-90d6-a19e1a077f7c">
 
+Ik ben naar de website van Astro gegaan, waar ze veel voorbeelden van Headless CMS geven met een guide. Ik heb uiteindelijk voor Storyblok gekozen, omdat ik een paar features hiervan heel interessant vind.
 
 Ik heb uiteindelijk lang gezocht en heb Storyblok uitgeprobeerd. Ik had op de website gekeken en ik zag dat zij de optie hadden om een live preview te hebben en een visual editor. Dit klonk heel interessant dus ik had snel een project gestart hiermee. 
 
