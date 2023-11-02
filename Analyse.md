@@ -130,6 +130,11 @@ Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt me
 
 
 ***
+## Astro
+
+Ik vind dat Astro heel makkelijk is om te gebruiken! Je kan eigenlijk gewoon in HTML werken. De documentatie is ook heel duidelijk. Het fijnste aan Astro vind ik dat het de routes automatisch voor mij aanmaakt. 
+
+## ButterCMS of Storyblok?
  
 Na een paar dagen gebruik te maken van ButterCMS ben ik achter een paar min punten gekomen. ButterCMS is niet heel duidelijk, bij de vorige CMS die ik heb gebruikt kon je iets dat je had verwijderd nog terug halen. Bij ButterCMS kan dit helemaal niet. Er is geen deel waar je recent verwijderde of versies terug kan halen. Dit is heel vervelend voor de content management experience. Voordat ik opzoek ben gegaan naar een alternatief, had ik nog even contact gezocht met de klantenservice van ButterCMS. Hier werd het bevestigd dat het inderdaad onmogelijk is. 
 
