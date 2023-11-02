@@ -126,4 +126,15 @@ Het is makkelijk om eerst met een starter te beginnen, zodat je kan zien hoe all
 
 ## Ervaring in week 2 en 3! 
 
-Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt met Astro en ButterCMS. 
+Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt met Astro en ButterCMS.
+
+
+***
+ 
+Na een paar dagen gebruik te maken van ButterCMS ben ik achter een paar min punten gekomen. ButterCMS is niet heel duidelijk, bij de vorige CMS die ik heb gebruikt kon je iets dat je had verwijderd nog terug halen. Bij ButterCMS kan dit helemaal niet. Er is geen deel waar je recent verwijderde of versies terug kan halen. Dit is heel vervelend voor de content management experience. Voordat ik opzoek ben gegaan naar een alternatief, had ik nog even contact gezocht met de klantenservice van ButterCMS. Hier werd het bevestigd dat het inderdaad onmogelijk is. 
+
+Ik heb uiteindelijk lang gezocht en heb Storyblok uitgeprobeerd. Ik had op de website gekeken en ik zag dat zij de optie hadden om een live preview te hebben en een visual editor. Dit klonk heel interessant dus ik had snel een project gestart hiermee. 
+
+De installatie ging heel makkelijk en je kon ook overal tutorials vinden. Je had verschillende guides, bijvoorbeeld voor developers, maar ook voor content managers. Wat ik al helemaal fijn vond was dat je de guides en tutorials op hun site kan filteren op framework! 
+
+En natuurlijk is het ook mogelijk om dingen die je hebt verwijderd terug te halen en zelfs terug te gaan naar de vorige versies. 
