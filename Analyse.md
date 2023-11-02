@@ -140,6 +140,9 @@ Het fijnste aan Astro vind ik dat het de routes automatisch voor mij aanmaakt.
  
 Na een paar dagen gebruik te maken van ButterCMS ben ik achter een paar min punten gekomen. ButterCMS is niet heel duidelijk, bij de vorige CMS die ik heb gebruikt kon je iets dat je had verwijderd nog terug halen. Bij ButterCMS kan dit helemaal niet. Er is geen deel waar je recent verwijderde of versies terug kan halen. Dit is heel vervelend voor de content management experience. Voordat ik opzoek ben gegaan naar een alternatief, had ik nog even contact gezocht met de klantenservice van ButterCMS. Hier werd het bevestigd dat het inderdaad onmogelijk is. 
 
+<img width="1792" alt="Screenshot 2023-11-02 at 6 50 09 AM" src="https://github.com/moonlightlizaa/choices-choices-justify-your-tech-stack/assets/106411511/9013386b-067d-4e10-90d6-a19e1a077f7c">
+
+
 Ik heb uiteindelijk lang gezocht en heb Storyblok uitgeprobeerd. Ik had op de website gekeken en ik zag dat zij de optie hadden om een live preview te hebben en een visual editor. Dit klonk heel interessant dus ik had snel een project gestart hiermee. 
 
 De installatie ging heel makkelijk en je kon ook overal tutorials vinden. Je had verschillende guides, bijvoorbeeld voor developers, maar ook voor content managers. Wat ik al helemaal fijn vond was dat je de guides en tutorials op hun site kan filteren op framework! 
