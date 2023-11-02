@@ -132,7 +132,9 @@ Hier documenteer ik mijn experience wanneer ik de website van OBA heb gemaakt me
 ***
 ## Astro
 
-Ik vind dat Astro heel makkelijk is om te gebruiken! Je kan eigenlijk gewoon in HTML werken. De documentatie is ook heel duidelijk. Het fijnste aan Astro vind ik dat het de routes automatisch voor mij aanmaakt. 
+Ik vind dat Astro heel makkelijk is om te gebruiken! Je kan eigenlijk gewoon in HTML werken. De documentatie is ook heel duidelijk.
+
+Het fijnste aan Astro vind ik dat het de routes automatisch voor mij aanmaakt. 
 
 ## ButterCMS of Storyblok?
  
